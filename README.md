@@ -1,5 +1,8 @@
 # Erdős Problem #555: Seven Explicit Multicolor Ramsey Lower Bounds for $C_6$ ($6 \le k \le 12$)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676789.svg)](https://doi.org/10.5281/zenodo.25676789)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Explicit, independently verified $k$-edge-colorings of complete graphs $K_N$ avoiding monochromatic 6-cycles ($C_6$) for every $k \in \{6, 7, 8, 9, 10, 11, 12\}$, establishing seven finite lower bounds on the multicolor even-cycle Ramsey numbers $R_k(C_6)$ ([Erdős Problem #555](https://www.erdosproblems.com/555)) that exceed all prior lower bounds known to us in Radziszowski's Dynamic Survey DS1 (Revision #18, April 2026) and public December 2026 preprints.
 
 ## Summary of Verified Bounds
